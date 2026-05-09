@@ -1,0 +1,204 @@
+[
+  {
+    "id": 1,
+    "name": "Urea Fertilizer",
+    "keywords": ["UREA", "IFFCO UREA", "NANO UREA", "URE", "URINA", "UREEA"]
+  },
+  {
+    "id": 2,
+    "name": "DAP Fertilizer",
+    "keywords": ["DAP", "DIAMMONIUM", "DI AMMONIUM PHOSPHATE", "0AP", "OAP", "DA"]
+  },
+  {
+    "id": 3,
+    "name": "Potash Fertilizer",
+    "keywords": ["POTASH", "MOP", "MURIATE OF POTASH", "POT", "POTASSIUM"]
+  },
+  {
+    "id": 4,
+    "name": "NPK 20-20-0",
+    "keywords": ["NPK 20", "20-20-0", "NPK", "NPK20", "N20P20K0"]
+  },
+  {
+    "id": 5,
+    "name": "NPK 10-26-26",
+    "keywords": ["10-26-26", "NPK 10", "NPK 102626", "N10P26K26"]
+  },
+  {
+    "id": 6,
+    "name": "Super Phosphate",
+    "keywords": ["SSP", "SUPER PHOSPHATE", "PHOSPHATE", "SINGLE PHOSPHATE"]
+  },
+  {
+    "id": 7,
+    "name": "Ammonium Sulphate",
+    "keywords": ["AMMONIUM SULPHATE", "AS", "SULPHATE", "AMMONIUM SULFATE", "AMS"]
+  },
+  {
+    "id": 8,
+    "name": "Zinc Sulphate",
+    "keywords": ["ZINC", "ZINC SULPHATE", "ZN", "ZINC SULFATE", "ZNSO4"]
+  },
+  {
+    "id": 9,
+    "name": "Gypsum Fertilizer",
+    "keywords": ["GYPSUM", "SOIL CONDITIONER", "CALCIUM SULPHATE", "GYP"]
+  },
+  {
+    "id": 10,
+    "name": "Neem Cake",
+    "keywords": ["NEEM CAKE", "ORGANIC NEEM", "NEEM", "NEEM OIL"]
+  },
+  {
+    "id": 11,
+    "name": "Potassium Nitrate",
+    "keywords": ["KNO3", "POTASSIUM NITRATE", "NITRATE", "KN"]
+  },
+  {
+    "id": 12,
+    "name": "Magnesium Sulphate",
+    "keywords": ["EPSOM SALT", "MAGNESIUM SULPHATE", "MgSO4", "MAGNESIUM"]
+  },
+  {
+    "id": 13,
+    "name": "Boron Fertilizer",
+    "keywords": ["BORON", "BORIC ACID", "BORAX", "B"]
+  },
+  {
+    "id": 14,
+    "name": "Manganese Sulphate",
+    "keywords": ["MANGANESE", "MANGANESE SULPHATE", "MnSO4", "MNSO"]
+  },
+  {
+    "id": 15,
+    "name": "Calcium Nitrate",
+    "keywords": ["CALCIUM NITRATE", "Ca(NO3)2", "CALNITRO", "NITRATE"]
+  }
+]]
+  },
+  {
+    "id": 11,
+    "name": "Vermicompost",
+    "keywords": ["VERMICOMPOST", "COMPOST", "ORGANIC COMPOST"]
+  },
+  {
+    "id": 12,
+    "name": "Coco Peat",
+    "keywords": ["COCO PEAT", "COCOPEAT", "PEAT"]
+  },
+  {
+    "id": 13,
+    "name": "Paddy Seeds",
+    "keywords": ["PADDY", "RICE SEED", "PADDY SEEDS"]
+  },
+  {
+    "id": 14,
+    "name": "Wheat Seeds",
+    "keywords": ["WHEAT", "WHEAT SEED"]
+  },
+  {
+    "id": 15,
+    "name": "Maize Seeds",
+    "keywords": ["MAIZE", "CORN", "MAIZE SEED"]
+  },
+  {
+    "id": 16,
+    "name": "Cotton Seeds",
+    "keywords": ["COTTON", "BT COTTON", "COTTON SEED"]
+  },
+  {
+    "id": 17,
+    "name": "Groundnut Seeds",
+    "keywords": ["GROUNDNUT", "PEANUT", "GROUNDNUT SEED"]
+  },
+  {
+    "id": 18,
+    "name": "Tomato Seeds",
+    "keywords": ["TOMATO", "HYBRID TOMATO"]
+  },
+  {
+    "id": 19,
+    "name": "Chilli Seeds",
+    "keywords": ["CHILLI", "CHILI", "RED CHILLI"]
+  },
+  {
+    "id": 20,
+    "name": "Brinjal Seeds",
+    "keywords": ["BRINJAL", "EGGPLANT", "AUBERGINE"]
+  },
+  {
+    "id": 21,
+    "name": "Glyphosate Herbicide",
+    "keywords": ["GLYPHOSATE", "ROUNDUP", "HERBICIDE"]
+  },
+  {
+    "id": 22,
+    "name": "Atrazine Herbicide",
+    "keywords": ["ATRAZINE", "WEED KILLER"]
+  },
+  {
+    "id": 23,
+    "name": "Imidacloprid Insecticide",
+    "keywords": ["IMIDACLOPRID", "INSECTICIDE"]
+  },
+  {
+    "id": 24,
+    "name": "Chlorpyrifos Insecticide",
+    "keywords": ["CHLORPYRIFOS", "TERMITE", "PESTICIDE"]
+  },
+  {
+    "id": 25,
+    "name": "Mancozeb Fungicide",
+    "keywords": ["MANCOZEB", "FUNGICIDE"]
+  },
+  {
+    "id": 26,
+    "name": "Carbendazim Fungicide",
+    "keywords": ["CARBENDAZIM", "FUNGICIDE", "CARBEN"]
+  },
+  {
+    "id": 27,
+    "name": "Drip Irrigation Pipe",
+    "keywords": ["DRIP PIPE", "IRRIGATION PIPE", "DRIP"]
+  },
+  {
+    "id": 28,
+    "name": "Sprayer Pump",
+    "keywords": ["SPRAYER", "PUMP SPRAYER", "KNAPSACK"]
+  },
+  {
+    "id": 29,
+    "name": "Garden Hose Pipe",
+    "keywords": ["HOSE PIPE", "GARDEN PIPE"]
+  },
+  {
+    "id": 30,
+    "name": "Bio Fertilizer",
+    "keywords": ["BIO FERTILIZER", "AZOSPIRILLUM", "RHIZOBIUM"]
+  },
+  {
+    "id": 31,
+    "name": "IFFCO Nano Urea",
+    "keywords": ["IFFCO", "NANO UREA", "IFFCO NANO"]
+  },
+  {
+    "id": 32,
+    "name": "Coromandel Gromor",
+    "keywords": ["GROMOR", "COROMANDEL", "GROMOR FERTILIZER"]
+  },
+  {
+    "id": 33,
+    "name": "Tata Rallis Pesticide",
+    "keywords": ["RALLIS", "TATA RALLIS", "RALLIS INDIA"]
+  },
+  {
+    "id": 34,
+    "name": "Organic Plant Growth Booster",
+    "keywords": ["GROWTH BOOSTER", "PLANT BOOSTER", "BIO BOOSTER"]
+  },
+  {
+    "id": 35,
+    "name": "Cattle Feed",
+    "keywords": ["CATTLE FEED", "ANIMAL FEED", "FEED"]
+  }
+]
